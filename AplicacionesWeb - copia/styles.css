@@ -1,0 +1,113 @@
+body{
+    margin: 2;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+/*Estilo del menu*/
+nav{
+    background-color: #4b4848ce;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15 px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: rgb(2, 3, 117);
+    transform: scale(1.5);
+}
+
+/*Contenido de cada seccion*/
+section{
+    display: none;
+    padding: 20 px;
+    text-align: justify;
+}
+section.active{
+    display: block;
+}
+h1{
+    color: #000000;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+img{
+    max-width: 150px;
+    border-radius: 0px;
+}
+a{
+    text-align: center;
+}
+
+.rec{
+    max-width: 200px;
+    border-radius: 0px;
+    margin: 20px auto;
+    display: block;
+}
+.sie{
+    max-width: 100px;
+    border-radius: 0px;
+    margin-right: 100px;
+    margin-left: 50px;
+}
+.ene{
+    max-width: 115px;
+    border-radius: 0px;
+    margin-right: 100px;
+}
+.pwc{
+    max-width: 120px;
+    border-radius: 0px;
+    margin-right: 100px;
+}
+.value{
+    max-width: 250px;
+    border-radius: 0px;
+    margin-right: 100px;
+}
+.jobb{
+    max-width: 110px;
+    border-radius: 0px;
+    margin-right: 15px;
+}
+.video{
+    max-width: 400px;
+    border-radius: 0px;
+    margin: 20px auto;
+    display: block;
+}
+.ventajas{
+    max-width: 200px;
+    border-radius: 0px;
+    margin: 20px auto;
+    display: block;
+}
+.dess{
+    max-width: 300px;
+    border-radius: 0px;
+    margin: 20px auto;
+    display: block;
+}
+
+/*Colores por seccion*/
+#mendix{ background-color: #dbe9ff;}
+#casos{background-color: #dbe9ff;}
+#ventajas {background-color: #dbe9ff;}
+#recursos {background-color: #dbe9ff;}
+#contacto {background-color: #dbe9ff;}
+#datos {background-color: #dbe9ff;}
+ 
